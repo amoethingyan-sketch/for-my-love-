@@ -1,0 +1,223 @@
+index.<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Favorite Person 🤍</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@300;400;500&display=swap');
+
+        body {
+            background-color: #fff5f5;
+            font-family: 'Poppins', sans-serif;
+            text-align: center;
+            color: #553c3c;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 600px;
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(254, 180, 180, 0.3);
+            border: 1px solid #ffe3e3;
+            transition: all 0.5s ease;
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            color: #d85c5c;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        /* Buttons styles */
+        .btn-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 30px;
+            height: 50px;
+            position: relative;
+        }
+
+        button {
+            padding: 12px 30px;
+            font-size: 1rem;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        #yesBtn {
+            background-color: #ff8a8a;
+            color: white;
+            box-shadow: 0 5px 15px rgba(255, 138, 138, 0.4);
+        }
+
+        #noBtn {
+            background-color: #e0dede;
+            color: #615a5a;
+            position: relative;
+        }
+
+        /* Heart Animation */
+        .heart-rain {
+            position: fixed;
+            top: -10%;
+            pointer-events: none;
+            animation: fall 3s linear infinite;
+            color: #ff8a8a;
+            font-size: 1.5rem;
+            z-index: 999;
+        }
+
+        @keyframes fall {
+            to {
+                transform: translateY(110vh) rotate(360deg);
+            }
+        }
+
+        /* Hide elements at first */
+        .hidden {
+            display: none;
+        }
+
+        /* Reasons and Letter Section */
+        .letter-content {
+            text-align: left;
+            margin-top: 30px;
+            white-space: pre-line;
+            line-height: 1.8;
+            font-size: 1.05rem;
+            border-top: 2px dashed #ffd1d1;
+            padding-top: 25px;
+        }
+
+        .reason-card {
+            background-color: #fff9f9;
+            border-left: 4px solid #ff8a8a;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 0 10px 10px 0;
+            text-align: left;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 🎵 Beautiful in White (Piano Cover) background audio hosted online -->
+    <audio id="bgMusic" loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3" type="audio/mp3">
+    </audio>
+
+    <!-- Quiz Box (မေးခွန်းအပိုင်း) -->
+    <div class="container" id="quizBox">
+        <h1>Hi, my baby. 🤍</h1>
+        <p>I have a little question before you read this...</p>
+        <p style="font-weight: 500; font-size: 1.3rem; color: #d85c5c; margin-top: 20px;">Will you still hold my hand and forgive me? 🥺</p>
+        
+        <div class="btn-container">
+            <button id="yesBtn" onclick="showLoveLetter()">Yes, I do! ✨</button>
+            <button id="noBtn" onmouseover="avoidNo()" onclick="avoidNo()">No 😤</button>
+        </div>
+    </div>
+
+    <!-- Letter & Reasons Box (စာနှင့် အကြောင်းပြချက်များအပိုင်း) -->
+    <div class="container hidden" id="letterBox" style="margin-top: 20px;">
+        <h1 style="color: #ff8a8a;">Thank You for Choosing Us! 💖</h1>
+        <p>မင်းကိုချစ်ရတဲ့ အကြောင်းရင်းလေးတွေနဲ့ ငါ့ရင်ထဲက စကားလုံးလေးတွေကို ဖတ်ကြည့်ပေးပါနော်...</p>
+        
+        <!-- Reasons Cards -->
+        <div class="reason-card">✨ မင်းက ငါ့အပေါ် အမြဲ စိတ်ရှည်ပေးလွန်းလို့...</div>
+        <div class="reason-card">✨ ငါ နားလည်ရခက်နေချိန်မှာတောင် လက်မလွှတ်ဘဲ ကြင်နာမှုကိုပဲ ရွေးချယ်ပေးခဲ့လို့...</div>
+        <div class="reason-card">✨ ငါတို့အတွက် မင်းလုပ်ပေးတဲ့ အရာရာတိုင်းကို ငါ အမြဲ သတိထားမိနေလို့...</div>
+
+        <!-- The Letter Content -->
+        <div class="letter-content">
+<strong>To My Favorite Person 🤍</strong>
+
+Hi, my baby.
+
+If you're reading this, thank you for taking the time to open it.
+
+I've been thinking a lot about us, and I realized something. I don't start arguments because I want to hurt you. Sometimes I let my emotions speak before my heart does, and by the time I realize it, I've already made you feel hurt. I'm truly sorry.
+
+You have always been patient with me, even when I'm difficult to understand. Thank you for choosing kindness instead of giving up on me. I know I don't say it enough, but I notice every little thing you do for us.
+
+These past few days have been harder because I haven't been able to see you. I miss you more than I can explain, and sometimes that loneliness turns into overthinking. That's not your fault, and I don't want it to become a burden for you.
+
+I'm not writing this because I want to prove that I'm right. I'm writing this because I love you, and I don't want us to keep hurting each other over misunderstandings.
+
+I promise I'll keep working on myself. I want to become someone who makes you feel safe, understood, and loved—not someone who makes you feel exhausted.
+
+Thank you for staying with me.
+Thank you for loving me.
+And thank you for believing in us, even when things aren't perfect.
+
+If you'll still hold my hand, I'll keep choosing you every single day.
+
+I love you so much, baby.
+
+<strong>Forever yours, Your girl. 🤍 🌷</strong>
+        </div>
+    </div>
+
+    <script>
+        // No ခလုတ်ကို နှိပ်မရအောင် ပြေးခိုင်းသည့် စနစ်
+        function avoidNo() {
+            const noBtn = document.getElementById('noBtn');
+            const x = Math.random() * (window.innerWidth - noBtn.offsetWidth - 50);
+            const y = Math.random() * (window.innerHeight - noBtn.offsetHeight - 50);
+            
+            noBtn.style.position = 'fixed';
+            noBtn.style.left = x + 'px';
+            noBtn.style.top = y + 'px';
+        }
+
+        // Yes နှိပ်လျှင် စာမျက်နှာပြောင်းပြီး သီချင်းဖွင့်၊ နှလုံးသားမိုးရွာပေးသည့် စနစ်
+        function showLoveLetter() {
+            document.getElementById('quizBox').classList.add('hidden');
+            document.getElementById('letterBox').classList.remove('hidden');
+            
+            const music = document.getElementById('bgMusic');
+            music.play().catch(error => {
+                console.log("Audio play allowed after user gesture.");
+            });
+            
+            setInterval(createHeart, 300);
+        }
+
+        // နှလုံးသားမိုးရွာသည့် Effect ဖန်တီးခြင်း
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.classList.add('heart-rain');
+            heart.innerText = '💖';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = Math.random() * 2 + 3 + 's';
+            heart.style.fontSize = Math.random() * 20 + 15 + 'px';
+            document.body.appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 5000);
+        }
+    </script>
+</body>
+</html>
